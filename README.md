@@ -1,5 +1,13 @@
 # Sports Betting Platform
 
+**[Try the interactive demo](https://prashant-ambati.github.io/Sports-Betting-Platform/)** · [Demo source](docs/demo.js) · No sign-in required
+
+Compare two fictional teams, remove the margin from decimal odds and simulate outcomes with a Poisson model.
+
+Synthetic fixtures and simulated scores only. Team goal counts are independent. No accounts, wagers or payment flows.
+
+Run locally with `python3 -m http.server 8000 --directory docs` and open http://localhost:8000.
+
 A comprehensive, end-to-end digital platform for virtual sports betting with real-time odds, secure betting mechanisms, and user account management.
 
 ## 🏗️ Architecture

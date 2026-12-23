@@ -139,6 +139,34 @@ function render() {
         ),
       )
       .join('')
+  const pmf = (mean) => {
+    let p = [Math.exp(-mean)]
+    for (let i = 1; i <= 25; i++) p.push((p[i - 1] * mean) / i)
+    return p
+  }
+  const probs = [0, 0, 0],
+    scores = [],
+    away = pmf(num('away'))
+  pmf(num('home')).forEach((a, h) =>
+    away.forEach((b, g) => {
+      probs[1 + Math.sign(g - h)] += a * b
+      scores.push([a * b, h + '–' + g])
+    }),
+  )
+  out.innerHTML +=
+    '<p>Poisson probabilities · scores through 25 per side</p>' +
+    probs
+      .map(
+        (p, i) =>
+          ['Home', 'Draw', 'Away'][i] + ' ' + (100 * p).toFixed(2) + '%',
+      )
+      .join(' / ') +
+    '<p>Most likely scores</p>' +
+    scores
+      .sort((a, b) => b[0] - a[0])
+      .slice(0, 5)
+      .map(([v, k]) => bar(k, v, scores[0][0], (100 * v).toFixed(2) + '%'))
+      .join('')
 }
 
 render()

@@ -1,6 +1,6 @@
 # Sports Betting Platform
 
-**[Try the interactive demo](https://prashant-ambati.github.io/Sports-Betting-Platform/)** · [Demo source](docs/demo.js) · No sign-in required
+[Showcase](https://prashant-ambati.github.io/Prashant-ambati/showcases/match-pricing/) · **[Open live app](https://prashant-ambati.github.io/Sports-Betting-Platform/)** · [App source](docs/demo.js) · No sign-in required
 
 Compare two fictional teams, remove the margin from decimal odds and simulate outcomes with a Poisson model.
 
@@ -170,3 +170,6 @@ sports-betting-platform/
 ## 📄 License
 
 MIT License - see LICENSE file for details 
+## Browser workspace
+
+Use the run library to save up to 12 reports in this browser and compare them side by side. Export a current run as CSV or JSON, or import a JSON report from this app. Reports include entered text and results. Review them before sharing. Uploaded image pixels are excluded.
